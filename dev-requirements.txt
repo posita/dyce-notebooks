@@ -536,7 +536,7 @@ typing-extensions==4.12.2
     #   line-profiler
     #   mypy
     #   pip-tools
-ujson==5.10.0
+ujson==6.0.0
     # via
     #   python-lsp-jsonrpc
     #   python-lsp-server
