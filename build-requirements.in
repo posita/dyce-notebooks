@@ -4,4 +4,4 @@ ipympl
 ipywidgets
 jupyterlab_server
 jupyterlite-pyodide-kernel
-jupyterlite~=0.3
+jupyterlite~=0.8
